@@ -1,0 +1,128 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: Helvetica;
+    color: #323232;
+    border: none;
+
+}
+
+body{
+    background-image: url('../img/acariciar-perro.jpg') ;
+    background-size: cover;
+}
+ 
+textarea:focus, input :focus{
+    outline: none;
+}
+
+a{
+    font-size: .8rem;
+}
+
+#login-container{
+    background-color: white;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px 30px;
+    margin-top: 10vh;
+    border-radius: 10px;
+    text-align: center;
+}
+
+form{
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+
+label, input{
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+label{
+    font-weight: bold;
+}
+
+input{
+    border-bottom: 2px solid black;
+    padding: 10px;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+
+input:focus{
+    border-bottom: 2px solid #08558b;
+}
+
+
+#forgot-pass{
+    text-align: right;
+    display: block;
+}
+
+
+input[type="submit"]{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+    height: 40px;
+    border-radius: 20px;
+    margin-top: 30px;
+    color: #fff;
+    background-color: #08558b;
+
+}
+
+#social-container, #social-container p {
+    margin-bottom: 20px;
+}
+
+#social-container i {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    color: #fff;
+    margin: 0 5px;
+}
+
+.fa-facebook-f{
+    background-color: #3b5998;
+}
+.fa-linkedin{
+    background-color: #0077b5 ;
+}
+#register-container p{
+    margin-bottom: 10px;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Animated Card</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <div class ="card">
+        <h2 class="card_title">Something awesome
+            </h2>
+                <p class="card-body">wygywgeygywegygygwyeg
+                </p>
+                <a href="#" class="button">Learn More
+                </a>
+    </div>
+</body>
+</html>``
+
+
