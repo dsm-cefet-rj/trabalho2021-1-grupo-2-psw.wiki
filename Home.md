@@ -1,4 +1,4 @@
-**# AdoPet**
+# AdoPet
 Grupo 2: Lucas Ribeiro Jorge, Nicholas Capone, Nicole Santos e Rodrigo Moreira.
 
 Nome do software - AdoPet
