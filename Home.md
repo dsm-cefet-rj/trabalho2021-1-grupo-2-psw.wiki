@@ -18,7 +18,7 @@ Posteriormente após o usuário tem feito o login no site, ele terá acesso aos 
 ### Entidades
 Centros de adoção/ONGS, adoção e pet.
 
-### Casos de Uso: 
+### Casos de Uso
 Manutenção dos pets (4 casos de uso- CRUD- Create, Read, Delete e Upgrade)
 Manutenção dos centros de adoção (4 casos de uso- CRUD- Create, Read, Delete e Upgrade)
 Manutenção dos usuários (4 casos de uso- CRUD- Create, Read, Delete e Upgrade)
