@@ -1,0 +1,2 @@
+Primeiro os fornecedores (centros de adoção) cadastram seus pets disponíveis no site, com a descrição do animal como raça, porte, peso, tamanho do pelo, história e nome do pet.
+	Posteriormente após o usuário tem feito o login no site, ele terá acesso aos pets disponíveis em seu raio de localização ou estado(pet). Se o usuário se identificar com algum animal e quiser prosseguir com a adoção, ele entra em contato direto com o centro de adoção responsável pelo animal (adoção).
