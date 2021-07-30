@@ -1,2 +1,5 @@
 ### Tela de login
 https://ibb.co/Z2W46kN
+
+### Tela de Registro do Usuario
+![](https://media.discordapp.net/attachments/454348266566320129/870721617687371786/unknown.png?width=914&height=462)
