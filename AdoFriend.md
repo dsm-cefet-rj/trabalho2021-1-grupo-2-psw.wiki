@@ -13,7 +13,7 @@ Após a vacinação de grande parte da população adulta e a retomada da econom
 	Primeiro os fornecedores (centros de adoção) cadastram seus pets disponíveis no site, com a descrição do animal como raça, porte, peso, tamanho do pelo, história e nome do pet.
 	Posteriormente após o usuário tem feito o login no site, ele terá acesso aos pets disponíveis em seu raio de localização ou estado(pet). Se o usuário se identificar com algum animal e quiser prosseguir com a adoção, ele entra em contato direto com o centro de adoção responsável pelo animal (adoção).<br>
 <br>
- **Entidades:**Centros de adoção/ONGS, adoção e pet.
+ **Entidades**: Centros de adoção/ONGS, adoção e pet.
 
 **Casos de Uso:**<br> Manutenção dos pets (4 casos de uso- CRUD- Create, Read, Delete e Upgrade)
 
