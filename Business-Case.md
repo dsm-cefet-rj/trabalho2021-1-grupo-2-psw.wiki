@@ -47,7 +47,8 @@ Com isso, dividindo o VP Receita pelo VP despesas obtemos 1,27 como IBC
 ## 4. Benefícios
 
 * Hoje em dia, a maior parte das ONGs de adoção de animais se promovem sozinhas. Algumas ONGs podem estar dispostas a até pagar para anunciarem na aplicação. 
+* Publico alvo nichado, facilitando as campanhas de marketing.
 
 ## 5. Riscos
 
-* Falta de engajamento por parte de público (tanto por uso do aplicativo como por falta de doações)
+* Falta de engajamento por parte do público (tanto por uso do aplicativo como por falta de doações)
