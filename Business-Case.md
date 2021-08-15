@@ -38,17 +38,24 @@ Para as despesas, consideramos apenas os salários dos funcionários (4 desenvol
 
 ## 2. Período de Retorno
 
-Levando em consideração todos os valores apresentados, o Período de Retorno do Projeto é de 18 meses com lucro de R$ 2,51. O total de despesas nesse período somaram R$ 87.298,90.
+Levando em consideração todos os valores apresentados, o Período de Retorno do Projeto é de 18 meses. O total de despesas nesse período somaram R$ 102.058,11.
 
 ## 3. Índice Benefício Custo
 
-Com isso, dividindo o VP Receita pelo VP despesas obtemos 1,58 como IBC
+Com isso, dividindo o VP Receita pelo VP despesas obtemos 0,988 como IBC
 
-## 4. Benefícios
+## 4. LTV
+Receita média / usuário: R$ 3,15
+Recorrência: 2 meses
+Tempo de relacionamento: 1 ano
+
+LTV = R$ 6,30
+
+## 5. Benefícios
 
 * Hoje em dia, a maior parte das ONGs de adoção de animais se promovem sozinhas. Algumas ONGs podem estar dispostas a até pagar para anunciarem na aplicação. 
 * Publico alvo nichado, facilitando as campanhas de marketing.
 
-## 5. Riscos
+## 6. Riscos
 
 * Falta de engajamento por parte do público (tanto por uso do aplicativo como por falta de doações)
