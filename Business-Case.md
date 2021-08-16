@@ -45,11 +45,11 @@ Levando em consideração todos os valores apresentados, o Período de Retorno d
 Com isso, dividindo o VP Receita pelo VP despesas obtemos 0,988 como IBC
 
 ## 4. LTV
-Receita média / usuário: R$ 3,15
+Receita média / usuário: R$ 6,15
 Recorrência: 2 meses
 Tempo de relacionamento: 1 ano
 
-LTV = R$ 6,30
+LTV = R$ 12,30
 
 ## 5. Benefícios
 
