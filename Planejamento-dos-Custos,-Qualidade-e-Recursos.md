@@ -1,6 +1,6 @@
-#Orçamento
+# Orçamento
 ### [Planilha completa](https://docs.google.com/spreadsheets/d/1w-gS7jr9NCB_ThniWofXLOe73u4QzNIJ/edit?usp=sharing&ouid=109180830889030163848&rtpof=true&sd=true)
-<img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/orcamento.jpg>
+# <img align=center src=https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/orcamento.jpg>
 # Plano de Qualidade
 ### Padrões
 O projeto seguirá alguns padrões de qualidade visando um código limpo com a finalidade de evitar bugs e facilitar futuras atualizações, visando, desta forma, implementar bons hábitos desde o começo do projeto para evitar possíveis problemas no futuro.
