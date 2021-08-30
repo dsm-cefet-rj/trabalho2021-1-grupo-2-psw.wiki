@@ -8,3 +8,17 @@ O projeto seguirá alguns padrões de qualidade visando um código limpo com a f
 ### Testes
 Após as entregas principais serem feitas haverá um tempo para testes serem realizados. Esse tempo será utilizado para testar as funcionalidades, realizar alterações e validações. Desta maneira visamos evitar que erros e bugs passem despercebidos e gerem algum problema no futuro. Antes das entregas finais de front-end, back-end e a entrega geral também será realizado um teste geral. 
 
+# Recursos
+### Recursos Humanos
+* Equipe de Gerência de Projetos (4 membros)
+* Equipe de Desenvolvimento e Testes (4 membros)
+### Recursos Físicos
+* Computador pessoal
+* Internet
+* Instalação Elétrica
+### Ferramentas
+* Software de versionamento de código (Git)
+* Plataforma de repositórios online (GitHub)
+* Editor de código-fonte (VSCode)
+* Plataforma de Comunicação (MSTeams)
+* Software de Acompanhamento do Projeto (Project Libre)
