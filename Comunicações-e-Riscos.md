@@ -1,4 +1,5 @@
 # Comunicações e Riscos
+### [Tabela completa](https://docs.google.com/spreadsheets/d/1RhMu28ALPLxE8puOOJjjnoOG1VpwStL2UsrBkzC-k9U/edit#gid=2058013219)
 
 ## Planejamento de Comunicações
 
