@@ -15,3 +15,14 @@
 
 ![EAR do projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/EAR.PNG)
 
+### Impacto
+
+![Tabela de impactos do projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/impacto.PNG)
+
+### Análise Qualitativa dos Riscos
+
+![Tabela da Analise qualitativa dos riscos do projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/Qualitativa.PNG)
+
+### Análise Quantitativa dos Riscos
+
+![Tabela da analise Quantitativa dos Riscos do projeto](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-2-psw/blob/main/images/pages/Quantitativa.PNG)
